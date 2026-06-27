@@ -1,0 +1,14 @@
+[build]
+builder = "dockerfile"
+dockerfilePath = "Dockerfile"
+
+[deploy]
+startCommand = "--config /etc/livekit.yaml --bind 0.0.0.0"
+restartPolicyType = "always"
+
+[[services]]
+name = "livekit-server"
+
+[services.ports]
+http = 7880
+tcp = 7881

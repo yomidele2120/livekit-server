@@ -1,0 +1,23 @@
+port: 7880
+rtc:
+  tcp_port: 7881
+  port_range_start: 50000
+  port_range_end: 60000
+  use_external_ip: true
+
+redis:
+  address: ""
+
+room:
+  empty_timeout: 300
+  max_participants: 50
+
+turn:
+  enabled: false
+
+logging:
+  json: false
+  level: info
+
+# Keys are loaded from environment variables:
+# LIVEKIT_KEYS = "api_key: api_secret"
